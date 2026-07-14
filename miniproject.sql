@@ -1,4 +1,4 @@
-
+    
 
 CREATE DATABASE employee_db;
 USE employee_db;
@@ -26,6 +26,7 @@ INSERT INTO employees VALUES
 (102, 'Kiran', 40000, 1),
 (103, 'Sita', 55000, 2),
 (104, 'Arjun', 30000, 3);
+(105,'Chinnu',40000,5);
 
 
 SELECT * FROM employees;
